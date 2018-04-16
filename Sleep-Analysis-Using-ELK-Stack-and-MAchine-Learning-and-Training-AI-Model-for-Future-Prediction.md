@@ -10,7 +10,7 @@ Welcome to the SleepAnalysis_Fixers wiki!
 
 
 ## AIM:
-### To display interesting Analytics, interpretations and future prediction on the sleep patterns of an individual.
+###  Analyzing sleep patterns using ELK stack and training an Artificial Intelligence model using machine learning for future predictions of sleep patterns of an individual.
 
 ## Implemented using: 
 
