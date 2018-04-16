@@ -25,6 +25,50 @@ Check if all the installations are done perfectly.
 
 ## Configure ELK stack
 
+### Configure elasticsearch
+
+<title>sudo vim /etc/elasticsearch/elasticsearch.yml</title>
+
+Find the following line and update it with the IP address.
+
+<strong>network.host: 10.0.12.56<strong>
+
+### Start elasticsearch
+
+<title>
+sudo systemctl daemon-reload
+sudo systemctl enable elasticsearch.service
+sudo systemctl start elasticsearch.service
+</title>
+
+Verify if its working by browsing http://localhost:9200
+
+### Configure Kibana
+
+<title>sudo vim /etc/kibana/kibana.yml</title>
+
+Find the following lines and update for the IP address of your server:
+
+<strong>
+server.host: "192.168.1.133"
+elasticsearch.url: "http://192.168.1.133:9200"
+</strong>
+
+### Configure the max heap size:
+
+<title>sudo sysctl -w vm.max_map_count=262144</title>
+
+### Start Kibana
+
+<title>
+sudo systemctl enable kibana.service
+sudo systemctl start kibana.service
+</title>
+
+Verify if kibana is working by pointing to http://localhost:5601
+
+### Configure Logstash
+
 Next configure the logstash, specify the following sections in the configuration file.
 
 The three sections are:
@@ -32,9 +76,11 @@ The three sections are:
   filter
   output
 
-Implementation:
+##Implementation:
 
 To insert the sleeppattern CSV file data into the elasticsearch you have to notify the Logstash server.
+
+
 
 ## Kibana:
 
