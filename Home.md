@@ -78,7 +78,14 @@ Visualize page enables to visualize the data present in your Elasticsearch indic
 8. We can also select the labels and colors on both the axis. 
 
 Now we can save the patterns and add to the dashboard to visualize the data. Each visualized pattern will have the iframe and a link that can be added externally.   
-
+Result:   
+![](https://github.com/shruthipinnamwar/SleepAnalysis_Fixers/blob/master/Documentation/Analysis.jpeg)
+### Duartion VS How he felt afterwards
+![](https://github.com/shruthipinnamwar/SleepAnalysis_Fixers/blob/master/Documentation/Duration%20vs%20How%20felt%20afterwards.jpeg)
+## Dashboard with all analysis grapghs
+![](https://github.com/shruthipinnamwar/SleepAnalysis_Fixers/blob/master/Documentation/Dashboard.jpeg)
+## Future Prediction
+![](https://github.com/shruthipinnamwar/SleepAnalysis_Fixers/blob/master/Documentation/Future%20Prediction.jpeg)
 ## References :
 ### [https://www.elastic.co/learn](https://www.elastic.co/learn)
 ### [https://www.elastic.co/videos](https://www.elastic.co/videos)
