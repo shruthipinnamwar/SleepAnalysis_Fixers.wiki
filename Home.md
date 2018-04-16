@@ -1,5 +1,13 @@
 Welcome to the SleepAnalysis_Fixers wiki!
 
+## Team: 
+
+ Shruthi Pinnamwar
+ Bhargavi Reddy Siddipeta
+ Sharath Koppu
+ Aravind Sheri
+
+
 
 ## AIM:
 ### To display interesting Analytics, interpretations and future prediction on the sleep patterns of an individual.
