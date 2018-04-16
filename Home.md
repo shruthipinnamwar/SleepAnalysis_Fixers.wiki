@@ -2,10 +2,10 @@ Welcome to the SleepAnalysis_Fixers wiki!
 
 ## Team: 
 
- Shruthi Pinnamwar
- Bhargavi Reddy Siddipeta
- Sharath Koppu
- Aravind Sheri
+ ### Shruthi Pinnamwar
+ ### Bhargavi Reddy Siddipeta
+ ### Sharath Koppu
+ ### Aravind Sheri
 
 
 
