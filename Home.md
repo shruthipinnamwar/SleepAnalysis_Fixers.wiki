@@ -27,11 +27,11 @@ Check if all the installations are done perfectly.
 
 ### Configure elasticsearch
 
-<title>sudo vim /etc/elasticsearch/elasticsearch.yml</title>
+<title> sudo vim /etc/elasticsearch/elasticsearch.yml </title>
 
 Find the following line and update it with the IP address.
 
-<strong>network.host: 10.0.12.56<strong>
+<strong> network.host: 10.0.12.56 <strong>
 
 ### Start elasticsearch
 
@@ -45,7 +45,7 @@ Verify if its working by browsing http://localhost:9200
 
 ### Configure Kibana
 
-<title>sudo vim /etc/kibana/kibana.yml</title>
+<title> sudo vim /etc/kibana/kibana.yml </title>
 
 Find the following lines and update for the IP address of your server:
 
@@ -56,7 +56,7 @@ elasticsearch.url: "http://192.168.1.133:9200"
 
 ### Configure the max heap size:
 
-<title>sudo sysctl -w vm.max_map_count=262144</title>
+<title> sudo sysctl -w vm.max_map_count=262144 </title>
 
 ### Start Kibana
 
