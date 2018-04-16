@@ -34,7 +34,13 @@ The three sections are:
 
 Implementation:
 
-To insert this CSV file data into the elasticsearch you have to notify the Logstash server.
+To insert the sleeppattern CSV file data into the elasticsearch you have to notify the Logstash server.
+
+## Kibana:
+
+### Dashboard Page
+
+The Dashboard page displays a collection of saved visualizations. Here you can either add new visualizations or you can use any saved visualization as well.
 
 
 
