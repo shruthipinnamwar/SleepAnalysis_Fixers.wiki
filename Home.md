@@ -4,9 +4,23 @@ Welcome to the SleepAnalysis_Fixers wiki!
 ## AIM:
 ### To display interesting Analytics, interpretations and future prediction on the sleep patterns of an individual.
 
-## Tools used: 
+## Implemented using: 
+
 ### Elastic search, Logstash and Kibana
 
-## IMPLEMENTATION:
+## ELK Stack
+
+Elasticsearch is a distributed, JSON-based search and analytics engine designed for horizontal scalability, maximum reliability, and easy management.
+
+Logstash is a dynamic data collection pipeline with an extensible plugin ecosystem and strong Elasticsearch synergy.
+
+Kibana gives the visualization of data through a UI.
+
+## Pre-requisite:
+
+Main dependency for installing the ELK stack is Java. Make sure to install java 8 or above.
+Install ElasticSearch, Logstash and kibana. You can follow the steps included in the document.
+
+
 
 
