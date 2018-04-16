@@ -20,7 +20,8 @@ Welcome to the SleepAnalysis_Fixers wiki!
 
 Elasticsearch is a distributed, JSON-based search and analytics engine designed for horizontal scalability, maximum reliability, and easy management.
 
-Logstash is a dynamic data collection pipeline with an extensible plugin ecosystem and strong Elasticsearch synergy.
+Logstash is a dynamic data collection pipeline with an extensible plugin ecosystem and strong Elasticsearch synergy. This
+stores the input data and stores the indexed data in the kibana localhost.
 
 Kibana gives the visualization of data through a UI.
 
@@ -47,7 +48,9 @@ In this we can specify the CSV input file that contains the log files. This inpu
 We can specify separators and columns present in the input file. we can also change data types of the column. By default kibana takes each column as a textvalue. Mutate is used to convert the datatypes.
 
 **Output:**
-In this we need to specify where the indexed log data should be stored and visualized.Here we specified the output in the localhost of kibana. we should also specify the input and output file name 
+In this we need to specify where the indexed log data should be stored and visualized.Here we specified the output in the localhost of kibana. we should also specify the input and output file name.
+
+ 
  
 ## Implementation:
 
