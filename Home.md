@@ -50,13 +50,9 @@ We can specify separators and columns present in the input file. we can also cha
 **Output:**
 In this we need to specify where the indexed log data should be stored and visualized.Here we specified the output in the localhost of kibana. we should also specify the input and output file name.
 
- 
- 
 ## Implementation:
 
 To insert the sleeppattern CSV file data into the elasticsearch you have to notify the Logstash server.
-
-
 
 ## Kibana:
 
@@ -68,7 +64,7 @@ The Dashboard page displays a collection of saved visualizations. Here you can e
 
 Visualize page enables to visualize the data present in your Elasticsearch indices, in the form of charts, bars, pies etc. Here we can even build the dashboards which will display the related visualizations based on Elasticsearch queries. Here different types of visualization options are provided.
 
-For a bar chart, add an x-axis to choose a term (the ‘raw’ term)
+To visualize any pattern goto the visualize tab of kibana and add new pattern. Here we get a list of visualization types to select like bar graph, pie chart,line graph etc...once we select the pattern type, we get the list of indexed files as a source to select. Then we get the x-axis and y-axis to configure the csv data columns.In both the axis there are different operators like min,max,count,sum,range,date,histogram etc..Once the operator is selected we should select the column/field on which this should be applied.Now depends on the pattern type we selected,we get the required output. We can also select the labels and colors on both the axis. 
 
-Modify the y-axis filters accordingly and Kibana will show the available attributes to which the filter can apply
+Now we can save the patterns and add to the dashboard to visualize the data. Each visualized pattern will have the iframe and a link that can be added externally.   
 
