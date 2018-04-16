@@ -27,32 +27,32 @@ Check if all the installations are done perfectly.
 
 ### Configure elasticsearch
 
-<title> sudo vim /etc/elasticsearch/elasticsearch.yml </title>
+<h6> sudo vim /etc/elasticsearch/elasticsearch.yml </h6>
 
 Find the following line and update it with the IP address.
 
-<strong> network.host: 10.0.12.56 <strong>
+<h6> network.host: 10.0.12.56 <h6>
 
 ### Start elasticsearch
 
-<title>
+<h6>
 sudo systemctl daemon-reload
 sudo systemctl enable elasticsearch.service
 sudo systemctl start elasticsearch.service
-</title>
+</h6>
 
 Verify if its working by browsing http://localhost:9200
 
 ### Configure Kibana
 
-<title> sudo vim /etc/kibana/kibana.yml </title>
+<h6> sudo vim /etc/kibana/kibana.yml </h6>
 
 Find the following lines and update for the IP address of your server:
 
-<strong>
+<h6>
 server.host: "192.168.1.133"
 elasticsearch.url: "http://192.168.1.133:9200"
-</strong>
+</h6>
 
 ### Configure the max heap size:
 
@@ -60,10 +60,10 @@ elasticsearch.url: "http://192.168.1.133:9200"
 
 ### Start Kibana
 
-<title>
+<h6>
 sudo systemctl enable kibana.service
 sudo systemctl start kibana.service
-</title>
+</h6>
 
 Verify if kibana is working by pointing to http://localhost:5601
 
@@ -76,7 +76,7 @@ The three sections are:
   filter
   output
 
-##Implementation:
+## Implementation:
 
 To insert the sleeppattern CSV file data into the elasticsearch you have to notify the Logstash server.
 
