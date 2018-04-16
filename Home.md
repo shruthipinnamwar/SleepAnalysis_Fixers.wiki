@@ -79,3 +79,6 @@ Visualize page enables to visualize the data present in your Elasticsearch indic
 
 Now we can save the patterns and add to the dashboard to visualize the data. Each visualized pattern will have the iframe and a link that can be added externally.   
 
+## References : [https://www.elastic.co/learn](https://www.elastic.co/learn)
+## [https://www.elastic.co/videos](https://www.elastic.co/videos)
+## [https://www.elastic.co/webinars/getting-started-kibana?elektra=home&storm=sub2)
