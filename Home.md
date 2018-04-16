@@ -46,4 +46,7 @@ The Dashboard page displays a collection of saved visualizations. Here you can e
 
 Visualize page enables to visualize the data present in your Elasticsearch indices, in the form of charts, bars, pies etc. Here we can even build the dashboards which will display the related visualizations based on Elasticsearch queries. Here different types of visualization options are provided.
 
+For a bar chart, add an x-axis to choose a term (the ‘raw’ term)
+
+Modify the y-axis filters accordingly and Kibana will show the available attributes to which the filter can apply
 
