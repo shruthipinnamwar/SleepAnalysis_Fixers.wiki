@@ -19,7 +19,22 @@ Kibana gives the visualization of data through a UI.
 ## Pre-requisite:
 
 Main dependency for installing the ELK stack is Java. Make sure to install java 8 or above.
+
 Install ElasticSearch, Logstash and kibana. You can follow the steps included in the document.
+Check if all the installations are done perfectly.
+
+## Configure ELK stack
+
+Next configure the logstash, specify the following sections in the configuration file.
+
+The three sections are:
+  input
+  filter
+  output
+
+Implementation:
+
+To insert this CSV file data into the elasticsearch you have to notify the Logstash server.
 
 
 
