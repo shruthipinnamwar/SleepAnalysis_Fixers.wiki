@@ -42,6 +42,8 @@ To insert the sleeppattern CSV file data into the elasticsearch you have to noti
 
 The Dashboard page displays a collection of saved visualizations. Here you can either add new visualizations or you can use any saved visualization as well.
 
+### Visualize Page
 
+Visualize page enables to visualize the data present in your Elasticsearch indices, in the form of charts, bars, pies etc. Here we can even build the dashboards which will display the related visualizations based on Elasticsearch queries. 
 
 
