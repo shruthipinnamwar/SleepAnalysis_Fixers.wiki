@@ -35,13 +35,15 @@ Check if all the installations are done perfectly.
 ### Configure Logstash
 
 Next configure the logstash, specify the following sections in the configuration file.
-
+## [Config File](https://github.com/shruthipinnamwar/SleepAnalysis_Fixers/blob/master/src/logstash-6.2.3/sleep_log.conf)
 The three sections are:
   input
   filter
   output
 
 **Input:**
+
+## [Logs File](https://github.com/shruthipinnamwar/SleepAnalysis_Fixers/blob/master/src/logstash-6.2.3/bulk_sleep.csv)
 In this we can specify the CSV input file that contains the log files. This input is used to index the data for the kibana.
 
 **Filter:** 
